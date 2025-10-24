@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import Image from "next/image";
 import {
   Carousel,
   CarouselContent,
@@ -15,8 +16,14 @@ export function CarouselDemo() {
           <CarouselItem key={index}>
             <div className="p-1">
               <Card>
-                <CardContent className="flex h-180 items-center justify-center p-6">
-                  <span className="text-4xl font-semibold">{index + 1}</span>
+                <CardContent className="flex h-180  w-full items-center justify-center p-6">
+                  <Image
+                    className="w-fit"
+                    width={1000}
+                    height={1000}
+                    alt="slide"
+                    src={`/${index + 1}.png`}
+                  ></Image>
                 </CardContent>
               </Card>
             </div>
